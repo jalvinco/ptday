@@ -1,0 +1,22 @@
+-- Optional: run after creating auth users in Supabase Auth to seed verified therapists
+-- Replace user_id UUIDs with real auth.users IDs from your Supabase project.
+
+-- Example:
+-- INSERT INTO therapists (
+--   user_id, full_name, prc_license_number, license_doc_path,
+--   verification_status, specialties, clinic_name, district,
+--   location, session_fee_php, session_duration_min, modes
+-- ) VALUES (
+--   '00000000-0000-0000-0000-000000000001',
+--   'Elena Reyes, PTRP',
+--   'PRC-0048192',
+--   'licenses/prc-0048192.pdf',
+--   'verified',
+--   ARRAY['Orthopedic Rehab', 'ACL Recovery'],
+--   'High Street Physio Studio',
+--   'Bonifacio Global City, Taguig',
+--   ST_SetSRID(ST_MakePoint(121.0504, 14.5507), 4326)::geography,
+--   1850,
+--   60,
+--   ARRAY['clinic', 'home_visit']::session_mode[]
+-- );
