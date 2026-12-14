@@ -8,7 +8,7 @@
 --   location, session_fee_php, session_duration_min, modes
 -- ) VALUES (
 --   '00000000-0000-0000-0000-000000000001',
---   'Elena Reyes, PTRP',
+--   'CJ Arana, PTRP',
 --   'PRC-0048192',
 --   'licenses/prc-0048192.pdf',
 --   'verified',

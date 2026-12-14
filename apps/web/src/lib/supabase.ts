@@ -24,7 +24,7 @@ const PREVIEW_THERAPISTS: TherapistDTO[] = [
   {
     id: '11111111-1111-4111-8111-111111111101',
     userId: '22222222-2222-4222-8222-222222222201',
-    fullName: 'Elena Reyes, PTRP',
+    fullName: 'CJ Arana, PTRP',
     prcLicenseNumber: 'PRC-0048192',
     verificationStatus: 'verified',
     specialties: ['Orthopedic Rehab', 'ACL Recovery'],
@@ -56,7 +56,7 @@ const PREVIEW_THERAPISTS: TherapistDTO[] = [
   {
     id: '11111111-1111-4111-8111-111111111103',
     userId: '22222222-2222-4222-8222-222222222203',
-    fullName: 'Carla Mendoza, PTRP',
+    fullName: 'Yana Dela Cruz, PTRP',
     prcLicenseNumber: 'PRC-0041904',
     verificationStatus: 'verified',
     specialties: ['Neurological Rehab', 'Geriatric Mobility'],
